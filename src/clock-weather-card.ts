@@ -50,8 +50,8 @@ const ICON_DESCRIPTOR_CATEGORY_DESCRIPTIONS: Record<string, string[]> = {
     '"It\'s lobster thermidor hot" -Batman',
     '"It\'s gorgeous out. Just gorgeous" -Rhys',
     'Everything is awesome(ly) sunny',
-    'This sun\'s gonna get stuck in your head',
-    '17 days? We wont\'t last 17 hours in this sun',
+    'This sun\'s stuck in your head',
+    '17 days? We won\'t last 17 hours in this sun',
     'Hasta la vista, clouds',
     'You\'re gonna need a bigger hat',
     'You know why (it\'s sunny)',
@@ -65,16 +65,16 @@ const ICON_DESCRIPTOR_CATEGORY_DESCRIPTIONS: Record<string, string[]> = {
     'Skip the Vitamin D tablet today!',
     '"It\'s my time to shine" -Sun',
     'Get our squint on',
-    'It\'s like a Windows background out there',
+    'It\'s a Windows wallpaper out there',
     'Engage sunshine. Sunshine engaged',
-    'If atop did weather, it would say Sunny',
+    'If atop did weather: Sunny',
     'Solar panels will be happy today!',
     'I am walking on sunshine, yeah, yeah',
     'Sunshine inventory full, Tamagotchi mad',
     'Honey, where\'s my sunglasses (pants)?',
-    'Marsupalami, it\'s Graham for sunshine',
+    'Marsupilami, it\'s Graham for sunshine',
     'To infinity and sun beyond',
-    'That\'s not sunshine. THAT\'S sunshine',
+    'That\'s not sun. THAT\'S sun',
     'Nobody puts sunshine in a corner',
     '"I\'m kind of a big deal" -Sun',
     'You can\'t handle the sun',
@@ -83,10 +83,9 @@ const ICON_DESCRIPTOR_CATEGORY_DESCRIPTIONS: Record<string, string[]> = {
     'Game over, man, it\'s gorgeous out',
     'Never go full sun',
     'I\'m Ron Burgundy and it\'s sunny today?',
-    '60% of the time, it\'s sunny every time',
-    'I\'m in a glass case of sunshine',
-    'Sunny? Baxter, ya know I don\'t speak Spanish',
-    'It\'s so damn hot, milk was a bad choice',
+    '60% of the time, sunny every time',
+    'Sunny? Baxter, I don\'t speak Spanish',
+    'So hot, milk was a bad choice',
     'It\'s weapons grade sun out there!',
     'You had me at sunshine',
     'Sunshine, shaken not stirred',
@@ -98,24 +97,24 @@ const ICON_DESCRIPTOR_CATEGORY_DESCRIPTIONS: Record<string, string[]> = {
     'This weather belongs in a museum',
     'Only the penitent man brought his hat',
     'Come with me if you want to tan',
-    'Take the red pill, see how sunny it really is',
+    'Red pill: see how sunny it really is',
     'You are The ONE (who checked the forecast)',
-    'There is no spoon, there is only sunshine',
+    'There is no spoon, only sunshine',
     'It\'s not personal, it\'s just sunny',
-    'Keep your friends close, you\'re hat closer',
+    'Keep friends close, sunscreen closer',
     'Life is pain, sunshine is not',
-    'I am trapped in a glass case of sunshine',
-    'Creeper? Aww man, too sunny to care',
+    'Trapped in a glass case of sunshine',
+    'Creeper? Too sunny to care',
     'This is fine, said Steve, squinting',
-    'Diamonds are forever, sunshine is better',
-    'Open the pod bay doors HAL, it\'s sunny out',
+    'Diamonds are forever, so is this sun',
+    'Sorry Dave, it\'s too sunny to stay in',
     'Steve has left the mine, it\'s sunny out',
     'Eva scanned for clouds, found none',
     'As you wish, it\'s sunny',
-    'Open those solar panels Wall-E, its sunny!',
+    'Solar panel time Wall-E, it\'s sunny!',
     'Inconceivable! Not a cloud in sight',
     'Punch it Chewie, it\'s sunny',
-    '"Anyone can cook in this sun" -Gusteau',
+    '"Anyone can cook out here" -Gusteau',
     'The sky is Ada-Edudance level happy',
     'I feel the need, the need for sun'
   ],
@@ -130,15 +129,15 @@ const ICON_DESCRIPTOR_CATEGORY_DESCRIPTIONS: Record<string, string[]> = {
     'The Cosmos says - "Look up"',
     'Stars out! Amaze! Amaze! Amaze!',
     'Sweet Caroline, look at those stars',
-    'Ziggy played guitar, under these stars',
+    'Ziggy played guitar under these stars',
     'Heroes, just for one clear night',
-    'Life on Mars, nope, just stars on Earth',
+    'Life on Mars? No, stars on Earth',
     'Modern love, ancient stars tonight',
     'Young Americans, old stars tonight',
     'Is this the real sky, or just fantasy',
     'Eva scanned for clouds, found none',
     'Clear night, "My God, it\'s full of stars"',
-    'The stars are out, the universe says hi!',
+    'Stars are out, the universe says hi!',
     'Galileo would be smiling tonight',
     'The cosmos is in 4K tonight',
     'The universe is showing off tonight',
@@ -148,13 +147,13 @@ const ICON_DESCRIPTOR_CATEGORY_DESCRIPTIONS: Record<string, string[]> = {
     'Best seat in the universe, look up',
     'Ziggy Stardust would approve tonight',
     'The truth is out there, so are the stars',
-    'It\'s gone all Interstellar up there. STELLA!',
-    'Phone home tonight, skies are clear -ET',
+    'Interstellar skies. STELLA!',
+    'Clear skies, E.T. can phone home',
     'We\'re gonna need a bigger telescope',
     'Starman waiting in the sky',
-    'Space oddity? More like space audacity out there!',
-    'This is ground control, skies are clear',
-    'It\'s a van Gogh "Stary Night" out there',
+    'Space oddity? Nope, space clarity tonight!',
+    'Ground control: skies are clear',
+    'It\'s a van Gogh "Starry Night" out there',
     'Star gazing night, Dad needs a telescope',
     'Twinkle twinkle 200 sextillion stars',
     '2 trillion (10¹²) galaxies to see tonight',
@@ -171,8 +170,8 @@ const ICON_DESCRIPTOR_CATEGORY_DESCRIPTIONS: Record<string, string[]> = {
     'Great Scott, it\'s (partly) cloudy!"',
     'Honey, who shrunk the sun?',
     'Where we\'re going, we don\'t need clouds',
-    'Clouds ... not Amaze! Amaze! Amaze!',
-    'Houston, we have a bit of cloud problem',
+    'Clouds. Not Amaze! Amaze! Amaze!',
+    'Houston, we have a partial problem',
     'You\'ve got mail, I mean clouds',
     'You know why (it\'s cloudy)',
     'Every barn, every outhouse, find that sun',
@@ -180,18 +179,17 @@ const ICON_DESCRIPTOR_CATEGORY_DESCRIPTIONS: Record<string, string[]> = {
     'Have fun storming the clouds',
     'It\'s not personal Kathleen, just cloudy',
     'Say hello to my little sun patch',
-    '60% of the time, it\'s cloudy every time',
+    '60% of the time, cloudy every time',
     'In space, no one can hear the sky shrug',
     'To cloud or not to cloud, that is the forecast',
     'Houston, we have a cloud problem',
     'You talking to me, cloud?',
-    'Just a girl, standing under some clouds',
+    'Just a girl, standing under clouds',
     'Clear skies winning, clouds are trying',
     'The sky is vacillating',
     'Punch it Chewie, it\'s sunny ... ish',
     'Half time: Clear Skies 2, Clouds 1',
-    'Sky at Edwin/Ada movie indecision levels',
-    'The force is not so strong with this sun',
+    'The force is weak with this sun',
     'Is it mostly clear or partly cloudy?'
   ],
   cloudy: [
@@ -205,25 +203,25 @@ const ICON_DESCRIPTOR_CATEGORY_DESCRIPTIONS: Record<string, string[]> = {
     'Honey, who shrunk the sun?',
     'Where we\'re going, we don\'t need clouds',
     'Honey, where\'s my sun (pants)?',
-    'Clouds ... not Amaze! Amaze! Amaze!',
+    'Clouds. Not Amaze! Amaze! Amaze!',
     'Yesterday, the clouds seemed so far away',
     'I\'m (Lego) Batman, I don\'t need sunshine',
     '"I only work in black/grey skies" -Batman',
-    '"Iron Man sucks. So does this weather" -Batman',
-    'These cloud\'s gonna get stuck in your head',
+    '"Iron Man sucks. Clouds too" -Batman',
+    'These clouds are stuck in your head',
     'You know why (it\'s cloudy)',
-    'Grumpier sky than Edwin on a photo shoot',
+    'Grumpier than an Edwin photo',
     'The force is strong with these clouds',
-    'The one armed man took the sunshine',
+    'The one-armed man took the sun',
     'Sorry Dave, clouds are staying',
     'Keep the change ya filthy clouds',
     'Skynet predicted these clouds',
     'Eva scanned for clouds, found many!',
     'These are not the clouds you\'re looking for',
-    '60% of the time, it\'s cloudy every time',
+    '60% of the time, cloudy every time',
     'I\'ll make these clouds an offer',
     'Game over man, bring a jacket',
-    'Snakes. Why did it have to be clouds?',
+    'Why\'d it have to be snakes (clouds)?',
     'Roads? Where we\'re going, need sun',
     'I say nuke the clouds from orbit',
     'Never go full cloudy',
@@ -243,22 +241,21 @@ const ICON_DESCRIPTOR_CATEGORY_DESCRIPTIONS: Record<string, string[]> = {
     'Great Scott, it\'s drizzly!"',
     'Where\'s my umbrella (pants)?',
     'TARS, what\'s your rain setting? 90%',
-    'Drizzle ... not Amaze! Amaze! Amaze!',
-    'This drizzle\'s gonna get stuck in your head',
-    'Houston, we have a bit of drizzle problem',
+    'Drizzle. Not Amaze! Amaze! Amaze!',
+    'This drizzle\'s stuck in your head',
+    'Houston, we have a drizzle problem',
     'You know why (it\'s drizzly)',
     'Punch it Chewie, it\'s drizzly',
     'Skynet predicted this drizzle',
-    'Survival mode: drizzle makes it wetter',
+    'Survival mode: drizzle on',
     'Eva scanned for rain, found a little',
     'Chance of rain would be a fine thing',
     'Only penitent man avoids the drizzle',
     'Yippee-ki-yay, sort of raining',
-    '60% of the time, it drizzles every time',
+    '60% of the time, drizzles every time',
     'Come on rain, we need you!',
     'A brief sprinkle, your hair will survive',
-    'Just enough rain to bring the cookatoos out',
-    'Too shy to be real rain, counts though',
+    'Black cockatoo-grade drizzle',
     'Dad wouldn\'t stress, but would Nanny?'
   ],
   rain: [
@@ -271,16 +268,16 @@ const ICON_DESCRIPTOR_CATEGORY_DESCRIPTIONS: Record<string, string[]> = {
     'Great Scott, it\'s rainy!"',
     'Where\'s my umbrella (pants)?',
     'Time is relative, so is rain',
-    'You\'ve got to leave something behind in this rain',
+    'Those aren\'t mountains, they\'re puddles -Cooper',
     'TARS, what\'s your rain setting? 90%',
-    '"I won\'t leave you in the rain..." -TARS',
+    '"Won\'t leave you in the rain" -TARS',
     '"Slaves for my rainy robot colony" -TARS',
-    'Take the red pill, see how rainy it really is',
+    'Red pill: see how rainy it really is',
     'Blessed by the rain',
     'Help me if you can I am feelin rainy',
     'Rain ... not Amaze! Amaze! Amaze!',
     'Blame it on the rain, yeah, yeah',
-    'This rain\'s gonna get stuck in your head',
+    'This rain\'s stuck in your head',
     'Houston, we have a rain problem',
     'With this rain about, count me out',
     'You know why (it\'s rainy)',
@@ -295,15 +292,15 @@ const ICON_DESCRIPTOR_CATEGORY_DESCRIPTIONS: Record<string, string[]> = {
     'You\'re gonna need a bigger umbrella',
     'I hope Dad cleaned the gutters out',
     'Cockatoos screeching, rain\'s coming!',
-    'Grandma\'s favourite, bring on the rain!',
-    'Raining cats and dogs, pet-free zone violated',
+    'Grandma\'s favourite: rain!',
+    'Raining cats & dogs, call the ranger',
     'Keep your friends close, brolly closer',
     'I feel the need, the need for rain'
   ],
   thunderstorm: [
-    'Zeus is booked in today, Mum\'s favourite!',
-    'Red Alert! Thunderstorm, not gaming time!',
-    'I\'ve got a bad feeling about this weather'
+    'Zeus is in today, Mum\'s favourite!',
+    'Red Alert! (Not the game. Storm.)',
+    'I have a bad feeling about this sky -Han'
   ],
   windy: [
     'I\'ll have what the wind is having',
@@ -312,19 +309,19 @@ const ICON_DESCRIPTOR_CATEGORY_DESCRIPTIONS: Record<string, string[]> = {
     'It\'s not personal, it\'s just windy',
     'Frankly my dear, I don\'t give a gust',
     'Great Scott, it\'s windy!"',
-    'I\'ll be back ... once the wind dies down'
+    'I\'ll be back, once the wind drops'
   ],
   hazy: [
-    'As hazy as a Coopers Pale Ale out there'
+    'Coopers Pale Ale-level haze'
   ],
   fog: [
-    'It\'s as foggy as Toowoomba out there!'
+    'Foggy as Toowoomba out there!'
   ],
   dust: [
-    'The Pilbara called, it wants its dust back!'
+    'The Pilbara wants its dust back'
   ],
   frost: [
-    'Frosty the snowman was a jolly happy soul'
+    'Frosty the Snowman? In Perth?'
   ],
   snow: [
     'Snow! In Darlington? This has to be a bug!'
@@ -989,7 +986,7 @@ export class ClockWeatherCard extends LitElement {
         const descriptorDescriptions = category ? ICON_DESCRIPTOR_CATEGORY_DESCRIPTIONS[category] : null
         const descriptorDescription = descriptorDescriptions ? descriptorDescriptions[this.getDescriptionIndex(category, descriptorDescriptions.length)] : null
         text = text.replace(/\.+$/, '')
-        text += `\n${descriptorDescription ?? 'This weather is inscrutable, so do as Marsupalami would!'}`
+        text += `\n${descriptorDescription ?? 'This weather is inscrutable, so do as Marsupilami would!'}`
       } else {
         text = text.replace(/\.+$/, '')
         if (this.config.forecast_type === 'rain_daily' && text.toLowerCase().includes('rain')) {
@@ -1271,20 +1268,12 @@ export class ClockWeatherCard extends LitElement {
     if (!entityId) return html``
     const sensor = this.hass.states[entityId]
     if (!sensor) return html``
-    const attrs = sensor.attributes
-    const alertEntries: Array<{ incident: string, detailLines: string[], distance: string }> = []
-    for (const [key, value] of Object.entries(attrs)) {
-      if (['friendly_name', 'icon', 'unit_of_measurement'].includes(key)) continue
-      const parts = key.split('(')
-      const incident = parts[0].trim()
-      if (incident.toLowerCase() !== 'bushfire') continue
-      const rawDetails = parts.length > 1 ? parts[1].replace(/\)$/, '').trim() : ''
-      const commaSegments = rawDetails.split(',')
-      const detailLines = commaSegments.length > 2
-        ? [commaSegments.slice(0, 2).join(',').trim(), commaSegments.slice(2).join(',').trim()]
-        : [rawDetails]
-      alertEntries.push({ incident, detailLines, distance: String(value) })
-    }
+    const incidents: Array<{ suburbs: string, lga: string, status: string, cad_id: string, distance: number }> =
+      Array.isArray(sensor.attributes.incidents) ? sensor.attributes.incidents : []
+    const alertEntries = incidents.map(incident => ({
+      detailLines: [`${incident.suburbs}, ${incident.lga}`, `${incident.status}, CAD-ID: ${incident.cad_id}`],
+      distance: `${incident.distance}km`
+    }))
     if (alertEntries.length === 0) return html``
     return html`
       <clock-weather-card-today style="margin-top: 0.5rem;">
