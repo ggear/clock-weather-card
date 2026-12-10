@@ -339,26 +339,36 @@ const ICON_DESCRIPTOR_TO_CATEGORY: Record<string, string> = {
   clear: 'clear',
   mostly_sunny: 'partly_cloudy',
   partly_cloudy: 'partly_cloudy',
+  partly_cloudy_day: 'partly_cloudy',
+  partly_cloudy_night: 'partly_cloudy',
   cloudy: 'cloudy',
   overcast: 'cloudy',
   hazy: 'hazy',
+  haze: 'hazy',
   fog: 'fog',
   dust: 'dust',
+  dusty: 'dust',
   chance_shower: 'drizzle',
   light_shower: 'drizzle',
   shower: 'drizzle',
   drizzle: 'drizzle',
   light_rain: 'drizzle',
   showers: 'drizzle',
+  light_showers: 'drizzle',
   rain: 'drizzle',
   heavy_shower: 'rain',
+  heavy_showers: 'rain',
   heavy_rain: 'rain',
   chance_thunderstorm: 'thunderstorm',
   thunderstorm: 'thunderstorm',
+  storm: 'thunderstorm',
+  storms: 'thunderstorm',
   windy: 'windy',
+  wind: 'windy',
   frost: 'frost',
   snow: 'snow',
-  tropical_cyclone: 'tropical_cyclone'
+  tropical_cyclone: 'tropical_cyclone',
+  cyclone: 'tropical_cyclone'
 }
 
 const RAIN_CHANCE_DESCRIPTIONS: Array<[number, string, string]> = [
@@ -373,26 +383,36 @@ const ICON_DESCRIPTOR_TO_WEATHER_STATE: Record<string, string> = {
   clear: 'clear-night',
   mostly_sunny: 'sunny',
   partly_cloudy: 'partlycloudy',
+  partly_cloudy_day: 'partlycloudy',
+  partly_cloudy_night: 'partlycloudy',
   cloudy: 'cloudy',
   overcast: 'cloudy',
   hazy: 'fog',
+  haze: 'fog',
   fog: 'fog',
   dust: 'exceptional',
+  dusty: 'exceptional',
   chance_shower: 'rainy',
   light_shower: 'rainy',
   shower: 'rainy',
   showers: 'rainy',
+  light_showers: 'rainy',
   heavy_shower: 'pouring',
+  heavy_showers: 'pouring',
   drizzle: 'rainy',
   light_rain: 'rainy',
   rain: 'rainy',
   heavy_rain: 'pouring',
   chance_thunderstorm: 'lightning',
   thunderstorm: 'lightning-rainy',
+  storm: 'lightning-rainy',
+  storms: 'lightning-rainy',
   windy: 'windy',
+  wind: 'windy',
   frost: 'snowy',
   snow: 'snowy',
-  tropical_cyclone: 'exceptional'
+  tropical_cyclone: 'exceptional',
+  cyclone: 'exceptional'
 }
 
 console.info(
@@ -984,7 +1004,7 @@ export class ClockWeatherCard extends LitElement {
     if (text.length < 30 && !text.includes('\n')) {
       if (this.config.forecast_type === 'temp_daily') {
         const iconDescriptor = this.config.icon_descriptor_sensor ? this.getStringState(this.config.icon_descriptor_sensor) : null
-        const descriptorKey = iconDescriptor ? iconDescriptor.trim().toLowerCase().replace(/\s+/g, '_') : text.split(',')[0].trim().toLowerCase().replace(/\s+/g, '_')
+        const descriptorKey = iconDescriptor ? iconDescriptor.trim().toLowerCase().replace(/[\s-]+/g, '_') : text.split(',')[0].trim().toLowerCase().replace(/[\s-]+/g, '_')
         const category = ICON_DESCRIPTOR_TO_CATEGORY[descriptorKey]
         const descriptorDescriptions = category ? ICON_DESCRIPTOR_CATEGORY_DESCRIPTIONS[category] : null
         const descriptorDescription = descriptorDescriptions ? descriptorDescriptions[this.getDescriptionIndex(category, descriptorDescriptions.length)] : null
@@ -1462,7 +1482,7 @@ export class ClockWeatherCard extends LitElement {
 
   private getIconState (state: string): string {
     const iconDescriptor = this.config.icon_descriptor_sensor ? this.getStringState(this.config.icon_descriptor_sensor) : null
-    const iconDescriptorKey = iconDescriptor ? iconDescriptor.trim().toLowerCase().replace(/\s+/g, '_') : null
+    const iconDescriptorKey = iconDescriptor ? iconDescriptor.trim().toLowerCase().replace(/[\s-]+/g, '_') : null
     if (iconDescriptorKey && ICON_DESCRIPTOR_TO_WEATHER_STATE[iconDescriptorKey]) {
       return ICON_DESCRIPTOR_TO_WEATHER_STATE[iconDescriptorKey]
     }
