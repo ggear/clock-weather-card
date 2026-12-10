@@ -1758,6 +1758,7 @@ export class ClockWeatherCard extends LitElement {
       return forecasts
     }, {})
 
+    const today = DateTime.now().startOf('day')
     const merged = Object.values(agg)
       .reduce((agg: Array<{ forecast: MergedWeatherForecast, hadTemplow: boolean }>, forecasts) => {
         if (forecasts.length === 0) return agg
@@ -1766,6 +1767,7 @@ export class ClockWeatherCard extends LitElement {
         agg.push({ forecast: avg, hadTemplow })
         return agg
       }, [])
+      .filter((m) => hourly || m.forecast.datetime.toLocal().startOf('day') >= today)
       .sort((a, b) => a.forecast.datetime.toMillis() - b.forecast.datetime.toMillis())
 
     if (!hourly && merged.length >= 2 && !merged[0].hadTemplow) {
